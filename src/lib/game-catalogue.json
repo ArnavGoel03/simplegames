@@ -111,10 +111,6 @@
           "name": "Blackjack"
         },
         {
-          "id": "slots",
-          "name": "Slots"
-        },
-        {
           "id": "baccarat",
           "name": "Baccarat"
         },
@@ -133,6 +129,10 @@
         {
           "id": "sic-bo",
           "name": "Sic Bo"
+        },
+        {
+          "id": "slots",
+          "name": "Slots"
         },
         {
           "id": "keno",
