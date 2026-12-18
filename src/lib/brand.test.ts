@@ -126,8 +126,8 @@ describe("the games registry", () => {
     expect(GAMES[4].name).toBe("Casino");
     expect(GAMES[4].players).toBe("1 to 6 players");
     expect(GAMES[4].holds.split(", ")).toEqual([
-      "Teen Patti", "Roulette", "Blackjack", "Slots", "Baccarat", "Craps",
-      "Casino Hold'em", "Video Poker", "Sic Bo", "Keno", "Prize Wheel",
+      "Teen Patti", "Roulette", "Blackjack", "Baccarat", "Craps",
+      "Casino Hold'em", "Video Poker", "Sic Bo", "Slots", "Keno", "Prize Wheel",
     ]);
     expect(GAMES.some((game) => game.id === "rummy")).toBe(false);
     const deal = GAMES.find((game) => game.id === "taash")!;
